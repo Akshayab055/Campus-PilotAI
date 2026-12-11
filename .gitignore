@@ -1,0 +1,44 @@
+# Environment & Secrets
+.env
+.env.*
+
+*.env.local
+backend/.env
+frontend/.env
+client_secret*.json
+credentials*.json
+token*.json
+*.pem
+*.key
+
+# Database & Local Artifacts
+*.db
+*.sqlite
+*.sqlite3
+backend/sandbox_exports/*
+!backend/sandbox_exports/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+npm-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.deps/
+*.tsbuildinfo

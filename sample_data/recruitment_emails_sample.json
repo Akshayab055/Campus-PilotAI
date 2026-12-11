@@ -1,0 +1,56 @@
+[
+  {
+    "message_id": "sample-msg-technova-001",
+    "sender": "campus-hiring@technova.io",
+    "subject": "Campus Recruitment Drive 2027: TechNova Solutions - Software Engineer (12.5 LPA)",
+    "received_at": "2026-12-10T13:08:58.794416+00:00",
+    "source": "sample",
+    "is_recruitment": true,
+    "body": "Dear Placement Coordinator,\n\nTechNova Solutions is pleased to invite final-year students from the 2027 graduation batch for our Software Engineer campus recruitment drive.\n\nRole: Software Engineer (Full-Stack & Cloud Platform)\nCompensation: 12.5 LPA (CTC)\nJob Description: Build scalable backend microservices, React web interfaces, and AI-assisted developer tooling.\n\nEligibility Criteria:\n- Graduation Batch: 2027 batch only\n- Eligible Departments: CSE, IT, AI&DS\n- Minimum CGPA: 7.5\n- Maximum Active Backlogs: 0 (No active backlogs permitted)\n- Required Skills: Students with Java or Python knowledge\n- Placement Policy: Open only to students who are not already placed\n\nSchedule & Venue:\n- Registration Deadline: 2026-12-15\n- Recruitment Date: 2026-12-20\n- Time: 09:30 AM\n- Venue: Main Auditorium & Placement Seminar Hall A\n- Selection Process: Online Coding Assessment, Technical Interview (2 Rounds), HR Discussion\n\nContact: Meera Krishnan (campus-hiring@technova.io, +91-98400-11223)\nRegards,\nTechNova University Relations"
+  },
+  {
+    "message_id": "sample-msg-cloudbridge-002",
+    "sender": "talent@cloudbridge.dev",
+    "subject": "Open Campus Hiring: CloudBridge Systems - Graduate Associate Trainee",
+    "received_at": "2026-12-10T11:08:58.794416+00:00",
+    "source": "sample",
+    "is_recruitment": true,
+    "body": "Hello Placement Team,\n\nCloudBridge Systems is conducting an open-to-all campus drive for Graduate Associate Trainees.\n\nJob Role: Graduate Associate Trainee\nSalary Package: 6.5 LPA\nJob Description: Rotational engineering and operations track across cloud reliability, QA automation, and customer engineering.\n\nEligibility Criteria:\n- No eligibility restrictions: All departments are eligible\n- Batch: 2027\n- No minimum CGPA cutoff\n- Active backlogs permitted\n- Already placed students may also apply\n\nSchedule:\n- Registration Deadline: 2026-12-17\n- Drive Date: 2026-12-22\n- Time: 10:00 AM\n- Venue: Virtual (Zoom Assessment Link shared post registration)\n- Selection Process: Aptitude Test, Group Discussion, Personal Interview\n\nContact: talent@cloudbridge.dev\nBest regards,\nCloudBridge Campus Team"
+  },
+  {
+    "message_id": "sample-msg-vertex-003",
+    "sender": "university.careers@vertexfintech.com",
+    "subject": "Recruitment Notification: Vertex FinTech Corp - Systems & Full Stack Analyst",
+    "received_at": "2026-12-10T08:08:58.794416+00:00",
+    "source": "sample",
+    "is_recruitment": true,
+    "body": "Dear Placement Office,\n\nVertex FinTech Corp invites applications for Systems & Full Stack Analyst (Batch 2027).\n\nCompany: Vertex FinTech Corp\nRole: Systems & Full Stack Analyst\nPackage: 10.2 LPA\nJob Description: Develop low-latency payment APIs, reconciliation pipelines, and compliance dashboards.\n\nEligibility Criteria:\n- Eligible Departments: All departments except Civil Engineering\n- Graduation Batch: 2027\n- Academic Percentage: Minimum 70% in both 10th and 12th\n- Minimum CGPA: 7.0\n- Backlogs: Maximum one active backlog\n- Required Skills: Python or Java and SQL\n- Only unplaced students are eligible\n\nImportant Dates:\n- Registration Deadline: 2026-12-16\n- Recruitment Date: 2026-12-24\n- Time: 11:00 AM\n- Venue: Innovation Block Lab 204\n- Selection Process: Technical MCQ + Coding, System Design Interview, HR Round\n\nContact: university.careers@vertexfintech.com\nThanks,\nVertex FinTech Campus Recruitment"
+  },
+  {
+    "message_id": "sample-msg-quantumedge-004",
+    "sender": "hr@quantumedge.ai",
+    "subject": "Tentative Hiring Inquiry: QuantumEdge Labs - AI Research Intern",
+    "received_at": "2026-12-10T04:08:58.794416+00:00",
+    "source": "sample",
+    "is_recruitment": true,
+    "body": "Hi Placement Coordinator,\n\nWe at QuantumEdge Labs are exploring hiring a few students for an AI Research Intern role.\nThe stipend/CTC is yet to be finalized by leadership. We are thinking of CSE or AI&ML students with strong academic standing (maybe 7.5 or 8.0 CGPA, not finalized yet).\n\nWe haven't locked down the registration deadline or interview date yet, possibly sometime next month.\nPlease review and let us know if your placement cell would like to proceed.\n\nContact: hr@quantumedge.ai\nBest,\nQuantumEdge Recruiting"
+  },
+  {
+    "message_id": "sample-msg-apexcore-update-005",
+    "sender": "recruiting@apexcore.tech",
+    "subject": "UPDATE: Revised Eligibility Criteria for ApexCore Technologies - Backend Engineer Drive",
+    "received_at": "2026-12-10T15:08:58.794416+00:00",
+    "source": "sample",
+    "is_recruitment": true,
+    "body": "Dear Placement Coordinator,\n\nThis is a follow-up update regarding our upcoming ApexCore Technologies - Backend Engineer recruitment drive.\n\nTo widen student participation, we have revised our eligibility requirements as follows:\n- Updated Minimum CGPA: 7.5 (previously 8.0)\n- Eligible Departments: CSE, IT, AI&DS, AI&ML\n- Batch: 2027\n- Maximum Active Backlogs: 0\n- Required Skills: Python or Java\n- Registration Deadline: 2026-12-14\n- Recruitment Date: 2026-12-19\n- Time: 10:30 AM\n- Venue: Auditorium Hall B\n\nPlease recalculate eligible students and notify newly eligible candidates.\nContact: recruiting@apexcore.tech\nRegards,\nApexCore Talent Team"
+  },
+  {
+    "message_id": "sample-msg-newsletter-006",
+    "sender": "events@ieee-campus-chapter.org",
+    "subject": "Weekly Tech Digest: Annual Robotics Symposium & Guest Lecture Schedule",
+    "received_at": "2026-12-09T16:08:58.794416+00:00",
+    "source": "sample",
+    "is_recruitment": false,
+    "body": "Hello Faculty and Coordinators,\n\nPlease share the schedule for next week's Annual Robotics Symposium and student poster exhibition. Refreshments will be served in the Central Atrium at 4:00 PM.\n\nBest,\nIEEE Student Chapter"
+  }
+]
