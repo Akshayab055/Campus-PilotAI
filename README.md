@@ -1,79 +1,220 @@
 # CampusPilot AI
 
-**An autonomous multi-application agent for campus recruitment workflow automation**  
-*From Inbox to Opportunity Automatically*
+### From Inbox to Opportunity Automatically
 
-Built for the Vlinder Beyond the Chat Box AI Agent Hackathon, Track 1 Autopilot.
+CampusPilot AI is an AI-based automation system that helps college placement coordinators manage campus recruitment activities.
 
-CampusPilot reads recruitment messages from a scoped Gmail inbox, extracts requirements with Gemini, and evaluates eligibility with deterministic rules. A persistent workflow presents the action plan and records coordinator decisions, tool results, and measured duration. Depending on granted permissions and coordinator authorization, it can write a private Google Sheets tracker, publish a Google Form, create a Calendar event, and send Gmail notifications.
+This project was developed for the Vlinder "Beyond the Chat Box – AI Agent Hackathon" under Track 1 – Autopilot.
 
-## Local start on Windows
+## Problem Statement
 
-Requires Python 3.11+, Node.js and npm. In PowerShell, run from this directory:
+Placement coordinators spend a lot of time reading recruitment emails, checking student eligibility, creating registration forms, scheduling placement drives and sending notifications.
+
+Managing these activities manually takes time and may lead to errors or missed opportunities.
+
+## Proposed Solution
+
+CampusPilot AI automates the campus recruitment process by reading recruitment emails, extracting important information, identifying eligible students and preparing recruitment activities with coordinator approval.
+
+## Key Features
+
+- Automatic recruitment email monitoring
+- AI-based information extraction
+- Student eligibility checking
+- Google Forms integration
+- Google Sheets integration
+- Google Calendar scheduling
+- Email notifications
+- Student registration management
+- Placement dashboard and analytics
+- AI Agent Command Center
+- Workflow tracking and audit logs
+- Human approval before sensitive actions
+- Sandbox mode for testing
+
+## Technologies Used
+
+### Frontend
+- React.js
+- TypeScript
+- Tailwind CSS
+- Vite
+
+### Backend
+- Python
+- FastAPI
+- SQLAlchemy
+- Pydantic
+
+### Database
+- SQLite
+
+### Artificial Intelligence
+- Google Gemini API
+- AI Agent Workflow Engine
+- Rule-based eligibility checking
+
+### Integrations
+- Gmail API
+- Google Sheets API
+- Google Forms API
+- Google Calendar API
+- Google OAuth 2.0
+
+## How It Works
+
+1. The system reads recruitment emails from Gmail.
+2. Gemini AI extracts company details, eligibility criteria and deadlines.
+3. The system checks student records using eligibility rules.
+4. Eligible students are identified automatically.
+5. The AI agent prepares a recruitment action plan.
+6. The placement coordinator reviews and approves the actions.
+7. Based on permissions, the system creates registration forms, spreadsheets and calendar events.
+8. Notifications are sent to eligible students when authorized.
+9. All activities are recorded in the dashboard and audit logs.
+
+## System Architecture
+
+Recruitment Email
+        |
+        v
+AI Information Extraction
+        |
+        v
+Student Eligibility Checking
+        |
+        v
+AI Agent Workflow Engine
+        |
+        v
+Coordinator Approval
+        |
+        v
+Google Forms, Sheets, Calendar and Gmail
+        |
+        v
+Dashboard and Audit Logs
+
+## Safety and Security
+
+- Human approval before sensitive actions.
+- Google OAuth for secure account access.
+- API keys stored in local environment files.
+- Permission-based access to Google services.
+- Audit logs to track system activities.
+- Sandbox mode to test workflows safely.
+- Input validation and error handling.
+
+## Project Structure
+
+    CampusPilot-AI/
+    ├── backend/
+    │   ├── app/
+    │   │   ├── agents/
+    │   │   ├── integrations/
+    │   │   ├── models/
+    │   │   ├── routes/
+    │   │   ├── services/
+    │   │   └── utils/
+    │   ├── tests/
+    │   └── requirements.txt
+    ├── frontend/
+    ├── sample_data/
+    ├── docs/
+    ├── GOOGLE_SETUP.md
+    ├── README.md
+    └── start.bat
+
+## Installation and Setup
+
+### Requirements
+
+- Python 3.11 or above
+- Node.js
+- npm
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Akshayab055/Campus-PilotAI.git
+cd Campus-PilotAI
+```
+
+### Step 2: Install Backend Dependencies
 
 ```powershell
 python -m venv backend/.venv
 & ./backend/.venv/Scripts/python.exe -m pip install -r backend/requirements.txt
+```
+
+### Step 3: Install Frontend Dependencies
+
+```powershell
 npm.cmd --prefix frontend ci
+```
+
+### Step 4: Run the Application
+
+```powershell
 cmd /c start.bat
 ```
 
-Open http://localhost:5173. Swagger is at http://localhost:8000/docs. Without a local environment file, the development sandbox coordinator is `coordinator@example.com` with password `CampusPilot2026!`. The services bind to localhost. Use a private password and independent keys before configuring OAuth.
+### Step 5: Open the Application
 
-To start each service in its own terminal:
+Frontend: http://localhost:5173
 
-```powershell
-cd backend
-& ./.venv/Scripts/python.exe -m uvicorn app.main:app --host localhost --port 8000 --no-access-log
-```
+Backend API: http://localhost:8000/docs
 
-```powershell
-cd frontend
-npm.cmd run dev -- --host localhost --strictPort
-```
+## Sandbox Mode
 
-## Live mode
+The sandbox mode allows users to test the application without connecting real Google accounts.
 
-Follow [Google OAuth and the live demo](GOOGLE_SETUP.md) for the environment variables, API permissions, account consent, and TechNova test email. A Gmail account and Gemini API credentials are required for live verification. Each live write has its own opt-in environment flag. The Forms publishing response and intended responder access are checked separately. Confirm responder access from the drive before sending its registration URL.
+It uses sample recruitment emails and student data to demonstrate eligibility checking, registration, calendar scheduling and notification workflows.
 
-The **Run Sandbox Demo** button processes a sample email and records results in SQLite. The sandbox has synthetic students, an Excel tracker, local registration, an ICS calendar artifact, and a local outbox. Use its Command Center to review persisted steps, decisions, and the execution report. The demo uses the same workflow engine as live Gmail monitoring.
+Click the "Run Sandbox Demo" button to test the system.
 
-## Project layout
+## Live Mode
 
-```text
-CampusPilot-AI/
-  backend/
-    app/
-      agents/        Persistent workflow and action policy
-      integrations/  Google OAuth and API adapters
-      models/        SQLAlchemy models and Pydantic schemas
-      routes/        Protected FastAPI endpoints
-      services/      Extraction, eligibility, inbox, registration and updates
-      utils/         Session and encryption utilities
-    tests/
-    demo_email.py
-    generate_keys.py
-    requirements.txt
-  frontend/          React, TypeScript, Vite and Tailwind
-  sample_data/       Synthetic student CSV and recruitment scenarios
-  docs/
-  GOOGLE_SETUP.md
-  start.bat
-```
+Live mode requires Google OAuth credentials, Gemini API credentials and the required Google API permissions.
 
-## Verification
+Follow the instructions in [GOOGLE_SETUP.md](GOOGLE_SETUP.md) to configure live mode.
+
+## Testing
+
+Run backend tests from the project root:
 
 ```powershell
 cd backend
 & ./.venv/Scripts/python.exe -m pytest -q --basetemp=.pytest_cache/test-run
 ```
 
+Run the frontend build check from the project root:
+
 ```powershell
 npm.cmd --prefix frontend run build
 ```
 
-Unit and API tests use synthetic data and substitute Google calls where needed. Live verification requires separate Google consent and actual provider responses. Present the source Gmail message, eligibility explanations, measured elapsed time, and external resource IDs together in the Command Center. Time savings depend on the coordinator-entered manual baseline.
+Sandbox testing uses sample data. Live testing requires valid Google credentials and permissions.
 
-## Operational limits
+## Benefits
 
-Use a single backend worker per SQLite database. The workspace binds to one Gmail account. Exercise each live permission and responder-sharing policy before a real recruiting run. A dropped response to Gmail send or resource creation can require reconciliation in Google before any corrective action. Cancellation sends a workflow to review for manual resource reconciliation. Existing company forms are linked only after coordinator approval and their responses are outside CampusPilot's Forms synchronization. Calendar conflict checks inspect the primary calendar. Timed events currently use a three-hour allocation.
+- Reduces manual work for placement coordinators.
+- Saves time in recruitment management.
+- Helps reduce human errors.
+- Identifies eligible students automatically.
+- Organizes recruitment activities in one platform.
+- Helps prevent missed placement opportunities.
+
+
+
+## Developed By
+
+Akshaya B
+
+B.Tech – Artificial Intelligence and Data Science
+
+National Engineering College
+
+## Conclusion
+
+CampusPilot AI simplifies campus recruitment by combining artificial intelligence, workflow automation and Google services. It helps placement coordinators manage recruitment activities efficiently while maintaining human control over important decisions.
